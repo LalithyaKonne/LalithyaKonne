@@ -13,13 +13,12 @@
 
 ## 🚀 About Me  
 
-I'm a **B.Tech Computer Science student** passionate about building innovative software solutions using **Java Full Stack Development**, **MERN Stack**, **Machine Learning**, and **Artificial Intelligence**. I enjoy developing scalable web applications, exploring intelligent systems, and solving real-world problems through technology. My goal is to continuously improve my skills and create impactful projects that combine modern development practices with AI-driven solutions.  
+I'm a **B.Tech Computer Science student** passionate about building innovative software solutions using **Java Full Stack Development**, **Machine Learning**, and **Artificial Intelligence**. I enjoy developing scalable web applications, exploring intelligent systems, and solving real-world problems through technology. My goal is to continuously improve my skills and create impactful projects that combine modern development practices with AI-driven solutions.  
 
 - 🎓 B.Tech Computer Science Student  
 - ☕ Java Full Stack Developer  
-- 💻 MERN Stack Developer  
 - 🤖 AI & Machine Learning Enthusiast  
-- 🌱 Currently learning Advanced Java, Full Stack Development, MERN Stack, and Machine Learning  
+- 🌱 Currently learning Advanced Java, Full Stack Development, Arificial Intelligence and Machine Learning  
 - 📚 Continuous learner focused on modern technologies and best practices  
 - 🔧 Building real-world projects with Java, React, MongoDB, and AI  
 
